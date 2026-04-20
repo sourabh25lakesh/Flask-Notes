@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+
+<form method="POST">
+    <input type="text" name="title" class="form-control mb-2" placeholder="Title" required>
+    <textarea name="content" class="form-control mb-2" placeholder="Content" required></textarea>
+    <button class="btn btn-success">Save</button>
+</form>
+
+{% endblock %}

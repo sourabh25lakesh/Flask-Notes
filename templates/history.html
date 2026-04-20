@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h3>Deleted Notes ({{ count }})</h3>
+
+<a href="{{ url_for('index') }}">← Back to Home</a>
+
+<hr>
+
+{% if notes %}
+    {% for note in notes %}
+        <div class="note-card">
+
+            <h5>{{ note.title }}</h5>
+            <p>{{ note.content }}</p>
+            <small>Created: {{ note.created_at }}</small>
+
+            <div class="action-buttons">
+
+                <form action="{{ url_for('restore_note', id=note.id) }}" method="POST">
+                    <button class="btn btn-success btn-sm">
+                        Restore Note
+                    </button>
+                </form>
+
+                <form action="{{ url_for('permanent_delete', id=note.id) }}"
+                      method="POST"
+                      onsubmit="return confirm('Delete permanently?');">
+
+                    <button class="btn btn-danger btn-sm">
+                        Delete Forever
+                    </button>
+                </form>
+
+            </div>
+
+        </div>
+    {% endfor %}
+{% endif %}
+
+{% endblock %}

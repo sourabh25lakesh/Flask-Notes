@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body class="pdf-body">
+
+<h1 class="pdf-title">{{ note.title }}</h1>
+
+<div class="pdf-content">
+    <p>{{ note.content }}</p>
+</div>
+
+<div class="pdf-footer">
+    Created at: {{ note.created_at }}
+</div>
+
+</body>
+</html>

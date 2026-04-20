@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+
+<p class="text-muted">
+    Moved to history,You can restore it later.
+</p>
+
+<div class="card p-3 mb-3">
+    <h5>{{ note.title }}</h5>
+    <p>{{ note.content }}</p>
+</div>
+
+<form method="POST">
+    <button type="submit" class="btn btn-danger">
+        Yes, Delete
+    </button>
+
+    <a href="{{ url_for('index') }}" class="btn btn-secondary">
+        Cancel
+    </a>
+</form>
+
+{% endblock %}

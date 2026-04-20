@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.glass-card {
+    width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    color: white;
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+}
+
+.form-control::placeholder {
+    color: #eee;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: none;
+    color: white;
+}
+
+.btn-glass {
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-glass:hover {
+    background: rgba(255, 255, 255, 0.5);
+    color: black;
+}
+
+hr {
+    border-color: rgba(255,255,255,0.3);
+}
+
+
+.alert {
+    border-radius: 12px;
+}
+
+.note-card {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 12px;
+    background: rgb(255, 255, 255, 0.1);
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-start;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.restore-btn {
+    background: rgba(40, 167, 69, 0.7);
+    border: none;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.restore-btn:hover {
+    background: rgba(40, 167, 69, 1);
+}
+
+.delete-btn {
+    background: rgba(255, 77, 77, 0.8);
+    border: none;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: rgba(255, 0, 0, 1);
+}
+
+
+.btn-primary {
+    background: rgba(0,123,255,0.6);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: rgba(0,123,255,0.9);
+}
+
+
+
+/* =========================
+   Download Buttons (Glass UI)
+========================= */
+
+.download-btn {
+    border: none;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    backdrop-filter: blur(10px);
+}
+
+/* TXT Button */
+.txt-btn {
+    background: rgba(52, 152, 219, 0.6);
+}
+
+.txt-btn:hover {
+    background: rgba(52, 152, 219, 1);
+    transform: translateY(-1px);
+}
+
+/* PDF Button */
+.pdf-btn {
+    background: rgba(231, 76, 60, 0.6);
+}
+
+.pdf-btn:hover {
+    background: rgba(231, 76, 60, 1);
+    transform: translateY(-1px);
+}
+
+
+
+
+
