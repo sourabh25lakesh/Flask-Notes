@@ -74,11 +74,6 @@ python app.py
 http://127.0.0.1:5000/
 ```
 
----
-
-## 📸 Screenshots
-
-(Add screenshots of your app here)
 
 ---
 
@@ -104,5 +99,5 @@ This project is open-source and available under the MIT License.
 
 ## 🙌 Author
 
-Your Name
-GitHub: https://github.com/your-username
+Sourabh
+GitHub: https://github.com/sourabh25lakesh
